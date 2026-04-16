@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form page</title>
+    <link rel="stylesheet" href="css.css">
+		</head>
+    </main>
+	<body>
+		<h2>
+			You are on my website's form page. 
+            Here you can share your message to me, by completing the text boxes below.
+        </h2>
+	</body>	
+  <section>
+    <form method="post" action="#" aria-label="Contact form">
+      <fieldset>
+        <legend>Your details</legend>
+        <label for="name">Name (required)</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email (required)</label>
+        <input type="email" id="email" name="email" required>
+      </fieldset>
+      <fieldset>
+        <legend>What would you like to add?</legend>
+        <label for="msg">Message (required)</label>
+        <textarea id="msg" name="message" rows="5" required></textarea>
+      </fieldset>
+      <fieldset>
+        <legend>How did you hear about my website?</legend>
+        <label for="hear-course">Friends</label>
+        <input type="radio" id="hear-course" name="hear" value="course">
+        <label for="hear-search">Search / web</label>
+        <input type="radio" id="hear-search" name="hear" value="search">
+        <label for="hear-other">Other</label>
+        <input type="radio" id="hear-other" name="hear" value="other">
+      </fieldset>
+      <button type="submit">Send message</button>
+    </form>
+  </section>
+</main>
+<footer class="page-nav">
+    <h2><a href="index.html">Go back to home page</a></h2>
+</footer>
+</html>
